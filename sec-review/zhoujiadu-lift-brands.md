@@ -11,7 +11,7 @@ This inventory translates the currently compiled table based on field informatio
 | 上南花苑 / Shangnan Huayuan | Shanghai Mitsubishi | Otis | — |
 | 博爱家园 / Bo'ai Jiayuan | Shanghai Mitsubishi | Otis | — |
 | 紫竹华庭 / Zizhu Huating | KONE | Otis | — |
-| 云台苑 / Yuntai Yuan | Shanghai Mitsubishi | — | — |
+| 云台苑 / Yuntai Yuan | Shanghai Mitsubishi | — | 5 years |
 | 云台大厦 / Yuntai Building | Shanghai Mitsubishi | — | 3 years |
 | 恒大星级公寓 / Hengda Xingji Apartments | KONE | Otis (proposed) | — |
 | 成山路668弄 / Lane 668, Chengshan Road | Yungtay | — | — |
