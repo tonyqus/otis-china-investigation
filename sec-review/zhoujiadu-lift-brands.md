@@ -20,11 +20,11 @@ This inventory translates the currently compiled table based on field informatio
 
 ## Additional records requiring verification
 
-The following records are listed separately because the community name, address, or subdistrict affiliation remains to be verified.
+The following records are listed separately because the address or subdistrict affiliation remains to be verified. The contributor has confirmed the community name 爵士苑 (Jueshi Yuan).
 
 | Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand |
 |---|---|---|
-| 爵士苑（名称待核实） / Jueshi Yuan (name unverified) | Shanghai Mitsubishi | Shanghai Mitsubishi |
+| 爵士苑 / Jueshi Yuan | Shanghai Mitsubishi | Shanghai Mitsubishi |
 | 上南花城 / Shangnan Huacheng | KONE | — |
 | 成山路60弄（地址待核实） / Lane 60, Chengshan Road (address unverified) | Shanghai Alpha | — |
 
