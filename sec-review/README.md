@@ -7,7 +7,7 @@ This directory contains case-specific materials being prepared for the U.S. Secu
 | [Zizhu Huating - 紫竹华庭](zizhu-huating.md) | 13 | KONE (通力) | 24 years | Otis (奥的斯) | Contract page 2: estimated RMB 2,336,750 including tax, subject to price review; reported directed-procurement concern |
 | [Changli Huayuan - 昌里花园](changli-huayuan.md) | 54 | Shanghai Mitsubishi (上海三菱) and Hitachi (日立); allocation by brand not yet supplied | 23 years | Otis (奥的斯) | Owner-reported quantities, fees and directed-procurement concern |
 | [Shangnan Huayuan - 上南花苑](shangnan-huayuan.md) | To be supplied | To be supplied | To be supplied | To be supplied | Listed for preparation; details pending |
-| [Bo'ai Jiayuan - 博爱家园](boai-jiayuan.md) | 8 | Shanghai Mitsubishi (上海三菱) | Approximately 25 years | Otis (奥的斯) | Owner-reported RMB 180,000 each; RMB 1,440,000 calculated total; objections from some buildings |
+| [Bo'ai Jiayuan - 博爱家园](boai-jiayuan.md) | 8 | Shanghai Mitsubishi (上海三菱) | 25 years | Otis (奥的斯) | Owner-reported RMB 180,000 each; RMB 1,440,000 calculated total; objections from some buildings |
 
 Brand histories, service ages and replacement arrangements above are owner-reported. “Replacement brand” identifies the reported selected or intended brand; it does not establish that installation is complete. Changli Huayuan's 54 elevators are the combined count across its two original brands.
 
