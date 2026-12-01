@@ -28,6 +28,10 @@ The following records are listed separately because the address or subdistrict a
 | 上南花城 / Shangnan Huacheng | KONE | — | — |
 | 成山路60弄（地址待核实） / Lane 60, Chengshan Road (address unverified) | Shanghai Alpha | — | — |
 
+## Field observation on the timing of Otis replacements
+
+Based on the contributor's observations to date, the pattern of coordinated replacements with Otis elevators appears to have begun in 2025. By comparison, Yuntai Building (云台大厦) reportedly replaced its elevators approximately three years before the observation and selected Shanghai Mitsubishi rather than Otis. This is an observation based on the communities surveyed so far, rather than a verified subdistrict-wide start date or procurement policy.
+
 ## Notes
 
 - “—” means no information is provided in that field; it does not mean the community has no elevators.
