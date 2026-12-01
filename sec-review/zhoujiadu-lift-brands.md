@@ -20,13 +20,13 @@ This inventory translates the currently compiled table based on field informatio
 
 ## Additional records requiring verification
 
-The following records are listed separately because the address or subdistrict affiliation remains to be verified. The contributor has confirmed the community name 爵士苑 (Jueshi Yuan).
+The following records are listed separately because the address or subdistrict affiliation remains to be verified. The contributor has confirmed the community name 爵士苑 (Jueshi Yuan) and corrected the Chengshan Road address to Lane 601 (成山路601弄).
 
 | Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand | Reported time in service |
 |---|---|---|---|
 | 爵士苑 / Jueshi Yuan | Shanghai Mitsubishi | Shanghai Mitsubishi | — |
 | 上南花城 / Shangnan Huacheng | KONE | — | — |
-| 成山路60弄（地址待核实） / Lane 60, Chengshan Road (address unverified) | Shanghai Alpha | — | — |
+| 成山路601弄 / Lane 601, Chengshan Road | Shanghai Alpha | — | 8 months |
 
 ## Field observation on the timing of Otis replacements
 
