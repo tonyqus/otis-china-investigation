@@ -14,7 +14,7 @@ This inventory translates the currently compiled table based on field informatio
 | 云台苑 / Yuntai Yuan | Shanghai Mitsubishi | — | 5 years |
 | 云台大厦 / Yuntai Building | Shanghai Mitsubishi | — | 3 years |
 | 恒大星级公寓 / Hengda Xingji Apartments | KONE | Otis (proposed) | — |
-| 成山路668弄 / Lane 668, Chengshan Road | Yungtay | — | — |
+| 成山路668弄 / Lane 668, Chengshan Road | Yungtay | — | 2 years 11 months |
 | 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | — |
 | 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | — |
 
@@ -37,3 +37,5 @@ The following records are listed separately because the address or subdistrict a
 - The original record for Qiyi identifies the brand as “Mitsubishi”; it has not been expanded to “Shanghai Mitsubishi” without further evidence.
 
 - Reported time in service applies to the observed elevator and reflects the contributor's report, rather than the age of every elevator in the community.
+
+- For Lane 668, Chengshan Road, the contributor reports that the observed Yungtay elevator has been in service for 2 years 11 months and suspects it was replaced approximately three years before the observation. The replacement history and previous brand have not been verified; the reported service duration alone does not establish that a replacement occurred.
