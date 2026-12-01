@@ -16,7 +16,7 @@ This inventory translates the currently compiled table based on field informatio
 | 恒大星级公寓 / Hengda Xingji Apartments | KONE | Otis (proposed) | — |
 | 成山路668弄 / Lane 668, Chengshan Road | Yungtay | — | 2 years 11 months |
 | 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | — |
-| 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | — |
+| 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | 19 years |
 
 ## Additional records requiring verification
 
