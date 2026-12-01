@@ -17,7 +17,6 @@ This inventory translates the currently compiled table based on field informatio
 | 成山路668弄 / Lane 668, Chengshan Road | Yungtay | — | 2 years 11 months |
 | 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | — |
 | 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | 19 years |
-
 | 云台二小区（成山路601弄） / Yuntai No. 2 Residential Community (Lane 601, Chengshan Road) | Shanghai Alpha | — | 8 months |
 
 ## Additional records requiring verification
