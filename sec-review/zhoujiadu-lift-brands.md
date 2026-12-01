@@ -52,3 +52,7 @@ According to feedback from a resident of Jueshi Yuan (爵士苑), the subdistric
 
 - [Shanghai Municipal Government: 2024 Pudong public junior secondary school enrollment areas](https://www.shanghai.gov.cn/pdxqywjy/20241014/3c3e0ad8ba2145daad68261b647f463f.html) identifies Lane 601, Chengshan Road as 云台二小区 (Yuntai No. 2 Residential Community), within Zhoujiadu Subdistrict.
 - [Shanghai Municipal Government: 2025 Pudong public primary school enrollment areas](https://www.shanghai.gov.cn/pdxqywjy/20250513/4f1a0398a0504eb7a77656d3f5c62c1b.html) lists the same address and subdistrict, using the shortened community name 云二小区. These sources establish the community/address mapping, not the elevator brand or time in service, which remain contributor reports.
+
+## Background reference
+
+- [Zhoujiadu Subdistrict (周家渡街道) — Chinese Wikipedia](https://zh.wikipedia.org/wiki/%E5%91%A8%E5%AE%B6%E6%B8%A1%E8%A1%97%E9%81%93): background reference for the subdistrict and its residential communities; not evidence of elevator brands or service ages.
