@@ -2,36 +2,38 @@
 
 This inventory translates the currently compiled table based on field information supplied by the contributor and earlier research notes. It is not a comprehensive survey of every residential community in Zhoujiadu. English community names below are transliterations or descriptive translations for identification, rather than verified official English names.
 
-| Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand |
-|---|---|---|
-| 昌里雅苑 / Changli Yayuan | Shanghai Mitsubishi | — |
-| 昌里花园 / Changli Garden | Shanghai Mitsubishi; Hitachi | Otis |
-| 齐一小区 / Qiyi Residential Community | Mitsubishi | — |
-| 齐七小区（昌里东路395弄） / Qiqi Residential Community (Lane 395, Changli East Road) | KONE; Yungtay | — |
-| 上南花苑 / Shangnan Huayuan | Shanghai Mitsubishi | Otis |
-| 博爱家园 / Bo'ai Jiayuan | Shanghai Mitsubishi | Otis |
-| 紫竹华庭 / Zizhu Huating | KONE | Otis |
-| 云台苑 / Yuntai Yuan | Shanghai Mitsubishi | — |
-| 云台大厦 / Yuntai Building | Shanghai Mitsubishi | — |
-| 恒大星级公寓 / Hengda Xingji Apartments | KONE | Otis (proposed) |
-| 成山路668弄 / Lane 668, Chengshan Road | Yungtay | — |
-| 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — |
-| 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — |
+| Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand | Reported time in service |
+|---|---|---|---|
+| 昌里雅苑 / Changli Yayuan | Shanghai Mitsubishi | — | — |
+| 昌里花园 / Changli Garden | Shanghai Mitsubishi; Hitachi | Otis | — |
+| 齐一小区 / Qiyi Residential Community | Mitsubishi | — | — |
+| 齐七小区（昌里东路395弄） / Qiqi Residential Community (Lane 395, Changli East Road) | KONE; Yungtay | — | — |
+| 上南花苑 / Shangnan Huayuan | Shanghai Mitsubishi | Otis | — |
+| 博爱家园 / Bo'ai Jiayuan | Shanghai Mitsubishi | Otis | — |
+| 紫竹华庭 / Zizhu Huating | KONE | Otis | — |
+| 云台苑 / Yuntai Yuan | Shanghai Mitsubishi | — | — |
+| 云台大厦 / Yuntai Building | Shanghai Mitsubishi | — | 3 years |
+| 恒大星级公寓 / Hengda Xingji Apartments | KONE | Otis (proposed) | — |
+| 成山路668弄 / Lane 668, Chengshan Road | Yungtay | — | — |
+| 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | — |
+| 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | — |
 
 ## Additional records requiring verification
 
 The following records are listed separately because the address or subdistrict affiliation remains to be verified. The contributor has confirmed the community name 爵士苑 (Jueshi Yuan).
 
-| Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand |
-|---|---|---|
-| 爵士苑 / Jueshi Yuan | Shanghai Mitsubishi | Shanghai Mitsubishi |
-| 上南花城 / Shangnan Huacheng | KONE | — |
-| 成山路60弄（地址待核实） / Lane 60, Chengshan Road (address unverified) | Shanghai Alpha | — |
+| Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand | Reported time in service |
+|---|---|---|---|
+| 爵士苑 / Jueshi Yuan | Shanghai Mitsubishi | Shanghai Mitsubishi | — |
+| 上南花城 / Shangnan Huacheng | KONE | — | — |
+| 成山路60弄（地址待核实） / Lane 60, Chengshan Road (address unverified) | Shanghai Alpha | — | — |
 
 ## Notes
 
-- “—” means no replacement-brand information has been recorded; it does not mean the community has no elevators.
+- “—” means no information is provided in that field; it does not mean the community has no elevators.
 - A recorded brand may apply only to the elevators inspected, rather than every elevator in that community.
 - A replacement brand being listed does not establish that replacement work has been completed throughout the community.
 - Whether Lane 668, Chengshan Road overlaps with Hengda Xingji Apartments remains unverified. No total number of distinct communities is calculated.
 - The original record for Qiyi identifies the brand as “Mitsubishi”; it has not been expanded to “Shanghai Mitsubishi” without further evidence.
+
+- Reported time in service applies to the observed elevator and reflects the contributor's report, rather than the age of every elevator in the community.
