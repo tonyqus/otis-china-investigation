@@ -32,6 +32,10 @@ The following records are listed separately because the address or subdistrict a
 
 Based on the contributor's observations to date, the pattern of coordinated replacements with Otis elevators appears to have begun in 2025. By comparison, Yuntai Building (云台大厦) reportedly replaced its elevators approximately three years before the observation and selected Shanghai Mitsubishi rather than Otis. This is an observation based on the communities surveyed so far, rather than a verified subdistrict-wide start date or procurement policy.
 
+## Resident account from Jueshi Yuan (爵士苑)
+
+According to feedback from a resident of Jueshi Yuan (爵士苑), the subdistrict authorities recommended only Otis for the elevator replacement project. The resident stated that the homeowners' committee chose not to follow that recommendation and instead selected Shanghai Mitsubishi. This account is reported by the contributor and has not been independently verified against committee minutes, correspondence, or procurement records. It concerns Jueshi Yuan specifically and does not, by itself, establish a subdistrict-wide requirement to select Otis.
+
 ## Notes
 
 - “—” means no information is provided in that field; it does not mean the community has no elevators.
