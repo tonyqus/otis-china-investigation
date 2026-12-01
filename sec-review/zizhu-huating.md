@@ -7,6 +7,7 @@
 - Project name: **紫竹华庭 — Zizhu Huating**.
 - Administrative location: **Zhoujiadu Subdistrict (周家渡街道)**. According to the owner, Zizhu Huating and Changli Huayuan are both within this subdistrict.
 - Elevators: **13**.
+- Original elevators: **KONE (通力)**, reported by the owner to have been in service for **24 years** before replacement.
 - Contract amount: **RMB 2,336,750 including tax (approximately USD 350,238)**, described on page 2 as the estimated total for 13 elevators. This averages **RMB 179,750 per elevator (approximately USD 26,941)** (RMB 2,336,750 ÷ 13), rather than an exactly RMB 180,000 unit price.
 - Price qualification: page 2 provides for price review; the actual payment amount is subject to the price-review report. The average above is an arithmetic figure, not a separately verified itemized unit-price schedule.
 - Fee scope: elevator equipment and installation, including removal of existing elevators.
