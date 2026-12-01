@@ -18,15 +18,16 @@ This inventory translates the currently compiled table based on field informatio
 | 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | — |
 | 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | 19 years |
 
+| 云台二小区（成山路601弄） / Yuntai No. 2 Residential Community (Lane 601, Chengshan Road) | Shanghai Alpha | — | 8 months |
+
 ## Additional records requiring verification
 
-The following records are listed separately because the address or subdistrict affiliation remains to be verified. The contributor has confirmed the community name 爵士苑 (Jueshi Yuan) and corrected the Chengshan Road address to Lane 601 (成山路601弄).
+The following records are listed separately because the address or subdistrict affiliation remains to be verified. The contributor has confirmed the community name 爵士苑 (Jueshi Yuan).
 
 | Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand | Reported time in service |
 |---|---|---|---|
 | 爵士苑 / Jueshi Yuan | Shanghai Mitsubishi | Shanghai Mitsubishi | — |
 | 上南花城 / Shangnan Huacheng | KONE | — | — |
-| 成山路601弄 / Lane 601, Chengshan Road | Shanghai Alpha | — | 8 months |
 
 ## Field observation on the timing of Otis replacements
 
@@ -47,3 +48,8 @@ According to feedback from a resident of Jueshi Yuan (爵士苑), the subdistric
 - Reported time in service applies to the observed elevator and reflects the contributor's report, rather than the age of every elevator in the community.
 
 - For Lane 668, Chengshan Road, the contributor reports that the observed Yungtay elevator has been in service for 2 years 11 months and suspects it was replaced approximately three years before the observation. The replacement history and previous brand have not been verified; the reported service duration alone does not establish that a replacement occurred.
+
+## Public sources for community identification
+
+- [Shanghai Municipal Government: 2024 Pudong public junior secondary school enrollment areas](https://www.shanghai.gov.cn/pdxqywjy/20241014/3c3e0ad8ba2145daad68261b647f463f.html) identifies Lane 601, Chengshan Road as 云台二小区 (Yuntai No. 2 Residential Community), within Zhoujiadu Subdistrict.
+- [Shanghai Municipal Government: 2025 Pudong public primary school enrollment areas](https://www.shanghai.gov.cn/pdxqywjy/20250513/4f1a0398a0504eb7a77656d3f5c62c1b.html) lists the same address and subdistrict, using the shortened community name 云二小区. These sources establish the community/address mapping, not the elevator brand or time in service, which remain contributor reports.
