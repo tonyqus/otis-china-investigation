@@ -7,6 +7,7 @@
 - Administrative location: **Zhoujiadu Subdistrict (周家渡街道)**. According to the owner, Changli Huayuan (昌里花园) and Zizhu Huating (紫竹华庭) are both residential developments within this same subdistrict.
 
 - Elevators: **54**.
+- Original elevators: **Shanghai Mitsubishi (上海三菱)** and **Hitachi (日立)**, reported by the owner to have been in service for **23 years** before replacement.
 - Owner-reported unit price: **RMB 180,000 (approximately USD 26,979)**.
 - Calculated project amount: **RMB 9,720,000 (approximately USD 1,456,856)**. These figures are based on the owner's stated quantity and unit price; Changli Huayuan's contract amount has not yet been verified.
 - Fee scope: elevator equipment and installation, including removal of existing elevators.
