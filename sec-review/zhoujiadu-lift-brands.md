@@ -15,9 +15,13 @@ This inventory translates the currently compiled table based on field informatio
 | 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | 19 years |
 | 爵士苑（成山路648弄） / Jueshi Yuan (Lane 648, Chengshan Road) | Shanghai Mitsubishi | Shanghai Mitsubishi | 19 years 9 months (reported for Building 4) |
 
-## Communities reported to have replaced elevators within the past five years
+## Non-Otis elevator replacements and additions within the past five years
 
-The following five locations are grouped separately at the contributor's request. This grouping reflects field reports and the recorded service ages of the observed elevators, rather than independently verified replacement dates for all elevators in each community. Yuntai Yuan is included at the five-year boundary. For Lane 668, Chengshan Road, replacement remains an inference pending verification. For Yuntai No. 2 Residential Community, whether the observed elevator was a replacement or a newly added elevator remains to be verified.
+According to the contributor's field observations, the locations below also belong to Zhoujiadu Subdistrict and have had elevators replaced within approximately the past five years, except for Yuntai No. 2 Residential Community, which is an elevator-addition project. None of the recorded projects selected Otis: the observed brands are Shanghai Mitsubishi, Yungtay, and Shanghai Alpha. This comparison concerns the recorded projects, rather than every elevator in each community. Yuntai Yuan is included at the five-year boundary; the replacement history at Lane 668, Chengshan Road remains an inference pending verification.
+
+The contributor's assessment is that the apparent practice of directing procurement toward Otis began in 2024 or 2025. This timing is based on observations and resident accounts, rather than an independently verified subdistrict-wide procurement policy or start date.
+
+Yuntai No. 2 Residential Community (云台二小区) differs from the replacement projects: according to the contributor, the observed elevator was added to a building that previously had no elevator shaft, requiring a new shaft and associated civil works. In the contributor's experience, such addition projects typically require residents served by each elevator to contribute funds and therefore usually involve resident voting and a comparison of quotations from three competing brands. This describes the contributor's observations of usual practice, not a verified procedure for every addition project or a statement of a universal legal requirement.
 
 | Residential community / address (Chinese and English) | Observed elevator brand | Reported time in service |
 |---|---|---|
@@ -37,7 +41,7 @@ Shangnan Huacheng (上南花城), at Lanes 85 and 87, Yaohua Road, belongs to Sh
 
 ## Field observation on the timing of Otis replacements
 
-Based on the contributor's observations to date, the pattern of coordinated replacements with Otis elevators appears to have begun in 2025. By comparison, Yuntai Building (云台大厦) reportedly replaced its elevators approximately three years before the observation and selected Shanghai Mitsubishi rather than Otis. This is an observation based on the communities surveyed so far, rather than a verified subdistrict-wide start date or procurement policy.
+Based on the contributor's observations to date, the pattern of coordinated replacements with Otis elevators appears, in the contributor's assessment, to have begun in 2024 or 2025. By comparison, Yuntai Building (云台大厦) reportedly replaced its elevators approximately three years before the observation and selected Shanghai Mitsubishi rather than Otis. This is an observation based on the communities surveyed so far, rather than a verified subdistrict-wide start date or procurement policy.
 
 ## Resident account from Jueshi Yuan (爵士苑)
 
