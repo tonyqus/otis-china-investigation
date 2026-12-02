@@ -19,13 +19,14 @@ This inventory translates the currently compiled table based on field informatio
 | 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | 19 years |
 | 云台二小区（成山路601弄） / Yuntai No. 2 Residential Community (Lane 601, Chengshan Road) | Shanghai Alpha | — | 8 months |
 
-## Additional records requiring verification
+| 爵士苑（成山路648弄4号） / Jueshi Yuan (Lane 648, Chengshan Road, Building 4) | Shanghai Mitsubishi | Shanghai Mitsubishi | 19 years 9 months (reported for Building 4) |
 
-The following records are listed separately because the address or subdistrict affiliation remains to be verified. The contributor has confirmed the community name 爵士苑 (Jueshi Yuan).
+## Nearby community outside Zhoujiadu
+
+Shangnan Huacheng (上南花城), at Lanes 85 and 87, Yaohua Road, belongs to Shanggang Xincun Subdistrict (上钢新村街道), not Zhoujiadu. It is retained below for nearby-area comparison.
 
 | Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand | Reported time in service |
 |---|---|---|---|
-| 爵士苑4号 / Jueshi Yuan, Building 4 | Shanghai Mitsubishi | Shanghai Mitsubishi | 19 years 9 months (reported for Building 4) |
 | 上南花城 / Shangnan Huacheng | Shanghai Mitsubishi | — | 25 years |
 
 ## Field observation on the timing of Otis replacements
@@ -56,3 +57,5 @@ According to feedback from a resident of Jueshi Yuan (爵士苑), the subdistric
 ## Background reference
 
 - [Zhoujiadu Subdistrict (周家渡街道) — Chinese Wikipedia](https://zh.wikipedia.org/wiki/%E5%91%A8%E5%AE%B6%E6%B8%A1%E8%A1%97%E9%81%93): background reference for the subdistrict and its residential communities; not evidence of elevator brands or service ages.
+
+- The contributor identifies 爵士苑 (Jueshi Yuan) as Lane 648, Chengshan Road, Building 4. The [2025 government primary-school enrollment list](https://www.shanghai.gov.cn/pdxqywjy/20250513/4f1a0398a0504eb7a77656d3f5c62c1b.html) confirms that Lane 648 is in Zhoujiadu, using the community designation 川新小区（恒大星级公寓）. The name 爵士苑 is retained as supplied by the contributor; it is not conflated with 爵士悦 at Lane 529, Yuntai Road. The same source places 上南花城 at Lanes 85 and 87, Yaohua Road in Shanggang Xincun Subdistrict.
