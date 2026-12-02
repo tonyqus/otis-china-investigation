@@ -13,7 +13,7 @@ This inventory translates the currently compiled table based on field informatio
 | 恒大星级公寓 / Hengda Xingji Apartments | KONE | Otis (proposed) | — |
 | 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | 25 years 5 months |
 | 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | 19 years |
-| 爵士苑（成山路648弄） / Jueshi Yuan (Lane 648, Chengshan Road) | Shanghai Mitsubishi | Shanghai Mitsubishi | 19 years 9 months (reported for Building 4) |
+| 爵士苑（成山路648弄） / Jueshi Yuan (Lane 648, Chengshan Road) | Shanghai Mitsubishi | Not replaced; original elevators remain in service | 19 years 9 months (original elevator reported for Building 4) |
 
 ## Non-Otis elevator replacements and additions within the past five years
 
@@ -45,7 +45,7 @@ Based on the contributor's observations to date, the pattern of coordinated repl
 
 ## Resident account from Jueshi Yuan (爵士苑)
 
-According to feedback from a resident of Jueshi Yuan (爵士苑), the subdistrict authorities recommended only Otis for the elevator replacement project. The resident stated that the homeowners' committee chose not to follow that recommendation and instead selected Shanghai Mitsubishi. This account is reported by the contributor and has not been independently verified against committee minutes, correspondence, or procurement records. It concerns Jueshi Yuan specifically and does not, by itself, establish a subdistrict-wide requirement to select Otis.
+According to feedback from a resident of Jueshi Yuan (爵士苑), the subdistrict authorities recommended only Otis for the elevator replacement project. The resident stated that the homeowners' committee did not follow that recommendation. The contributor has clarified that no elevator replacement has taken place: the original Shanghai Mitsubishi elevators remain in service, with a reported service age of 19 years 9 months for Building 4. This community therefore is not an example of a completed replacement project selecting Shanghai Mitsubishi instead of Otis. This account is reported by the contributor and has not been independently verified against committee minutes, correspondence, or procurement records. It concerns Jueshi Yuan specifically and does not, by itself, establish a subdistrict-wide requirement to select Otis.
 
 ## Notes
 
