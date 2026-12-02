@@ -13,7 +13,7 @@ This inventory translates the currently compiled table based on field informatio
 | 恒大星级公寓 / Hengda Xingji Apartments | KONE | Otis (proposed) | — |
 | 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | 25 years 5 months |
 | 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | 19 years |
-| 爵士苑（成山路648弄） / Jueshi Yuan (Lane 648, Chengshan Road) | Shanghai Mitsubishi | - | 19 years 9 months (original elevator reported for Building 4) |
+| 爵士苑（成山路648弄） / Jueshi Yuan (Lane 648, Chengshan Road) | Shanghai Mitsubishi | — | 19 years 9 months (original elevator reported for Building 4) |
 
 ## Non-Otis elevator replacements and additions within the past five years
 
