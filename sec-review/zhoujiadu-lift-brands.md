@@ -18,8 +18,7 @@ This inventory translates the currently compiled table based on field informatio
 | 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | 25 years 5 months |
 | 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | 19 years |
 | 云台二小区（成山路601弄） / Yuntai No. 2 Residential Community (Lane 601, Chengshan Road) | Shanghai Alpha | — | 8 months |
-
-| 爵士苑（成山路648弄4号） / Jueshi Yuan (Lane 648, Chengshan Road, Building 4) | Shanghai Mitsubishi | Shanghai Mitsubishi | 19 years 9 months (reported for Building 4) |
+| 爵士苑（成山路648弄） / Jueshi Yuan (Lane 648, Chengshan Road) | Shanghai Mitsubishi | Shanghai Mitsubishi | 19 years 9 months (reported for Building 4) |
 
 ## Nearby community outside Zhoujiadu
 
