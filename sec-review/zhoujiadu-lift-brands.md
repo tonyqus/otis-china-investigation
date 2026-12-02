@@ -4,7 +4,7 @@ This inventory translates the currently compiled table based on field informatio
 
 | Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand | Reported time in service |
 |---|---|---|---|
-| 昌里雅苑 / Changli Yayuan | Shanghai Mitsubishi | — | — |
+| 昌里雅苑 / Changli Yayuan | Shanghai Mitsubishi | — | 1 year 2 months |
 | 昌里花园 / Changli Garden | Shanghai Mitsubishi; Hitachi | Otis | 23 years (original Shanghai Mitsubishi and Hitachi elevators, before replacement) |
 | 齐一小区 / Qiyi Residential Community | Mitsubishi | — | — |
 | 齐七小区（昌里东路395弄） / Qiqi Residential Community (Lane 395, Changli East Road) | KONE; Yungtay | — | — |
