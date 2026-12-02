@@ -25,7 +25,7 @@ The following records are listed separately because the address or subdistrict a
 
 | Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand | Reported time in service |
 |---|---|---|---|
-| 爵士苑 / Jueshi Yuan | Shanghai Mitsubishi | Shanghai Mitsubishi | — |
+| 爵士苑4号 / Jueshi Yuan, Building 4 | Shanghai Mitsubishi | Shanghai Mitsubishi | 19 years 9 months (reported for Building 4) |
 | 上南花城 / Shangnan Huacheng | KONE | — | — |
 
 ## Field observation on the timing of Otis replacements
