@@ -15,7 +15,7 @@ This inventory translates the currently compiled table based on field informatio
 | 云台大厦 / Yuntai Building | Shanghai Mitsubishi | — | 3 years |
 | 恒大星级公寓 / Hengda Xingji Apartments | KONE | Otis (proposed) | — |
 | 成山路668弄 / Lane 668, Chengshan Road | Yungtay | — | 2 years 11 months |
-| 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | — |
+| 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | 25 years 5 months |
 | 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | 19 years |
 | 云台二小区（成山路601弄） / Yuntai No. 2 Residential Community (Lane 601, Chengshan Road) | Shanghai Alpha | — | 8 months |
 
