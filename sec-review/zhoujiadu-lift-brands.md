@@ -4,21 +4,28 @@ This inventory translates the currently compiled table based on field informatio
 
 | Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand | Reported time in service |
 |---|---|---|---|
-| 昌里雅苑 / Changli Yayuan | Shanghai Mitsubishi | — | 1 year 2 months |
 | 昌里花园 / Changli Garden | Shanghai Mitsubishi; Hitachi | Otis | 23 years (original Shanghai Mitsubishi and Hitachi elevators, before replacement) |
 | 齐一小区 / Qiyi Residential Community | Mitsubishi | — | — |
 | 齐七小区（昌里东路395弄） / Qiqi Residential Community (Lane 395, Changli East Road) | KONE; Yungtay | — | — |
 | 上南花苑 / Shangnan Huayuan | Shanghai Mitsubishi | Otis | — |
 | 博爱家园 / Bo'ai Jiayuan | Shanghai Mitsubishi | Otis | 25 years 9 months (original Shanghai Mitsubishi elevators, before replacement) |
 | 紫竹华庭 / Zizhu Huating | KONE | Otis | 24 years (original KONE elevators, before replacement) |
-| 云台苑 / Yuntai Yuan | Shanghai Mitsubishi | — | 5 years |
-| 云台大厦 / Yuntai Building | Shanghai Mitsubishi | — | 3 years |
 | 恒大星级公寓 / Hengda Xingji Apartments | KONE | Otis (proposed) | — |
-| 成山路668弄 / Lane 668, Chengshan Road | Yungtay | — | 2 years 11 months |
 | 紫竹馨苑 / Zizhu Xinyuan | Shanghai Mitsubishi | — | 25 years 5 months |
 | 万科金色城品 / Vanke Jinse Chengpin | Shanghai Mitsubishi | — | 19 years |
-| 云台二小区（成山路601弄） / Yuntai No. 2 Residential Community (Lane 601, Chengshan Road) | Shanghai Alpha | — | 8 months |
 | 爵士苑（成山路648弄） / Jueshi Yuan (Lane 648, Chengshan Road) | Shanghai Mitsubishi | Shanghai Mitsubishi | 19 years 9 months (reported for Building 4) |
+
+## Communities reported to have replaced elevators within the past five years
+
+The following five locations are grouped separately at the contributor's request. This grouping reflects field reports and the recorded service ages of the observed elevators, rather than independently verified replacement dates for all elevators in each community. Yuntai Yuan is included at the five-year boundary. For Lane 668, Chengshan Road, replacement remains an inference pending verification. For Yuntai No. 2 Residential Community, whether the observed elevator was a replacement or a newly added elevator remains to be verified.
+
+| Residential community / address (Chinese and English) | Observed elevator brand | Reported time in service |
+|---|---|---|
+| 云台苑 / Yuntai Yuan | Shanghai Mitsubishi | 5 years |
+| 云台大厦 / Yuntai Building | Shanghai Mitsubishi | 3 years |
+| 云台二小区（成山路601弄） / Yuntai No. 2 Residential Community (Lane 601, Chengshan Road) | Shanghai Alpha | 8 months |
+| 成山路668弄 / Lane 668, Chengshan Road | Yungtay | 2 years 11 months |
+| 昌里雅苑 / Changli Yayuan | Shanghai Mitsubishi | 1 year 2 months |
 
 ## Nearby community outside Zhoujiadu
 
