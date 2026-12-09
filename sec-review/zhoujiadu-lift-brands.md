@@ -7,7 +7,7 @@ This inventory translates the currently compiled table based on field informatio
 | 昌里花园 / Changli Garden | Shanghai Mitsubishi; Hitachi | Otis | 23 years (original Shanghai Mitsubishi and Hitachi elevators, before replacement) |
 | 齐一小区 / Qiyi Residential Community | Mitsubishi | — | — |
 | 齐七小区（昌里东路395弄） / Qiqi Residential Community (Lane 395, Changli East Road) | KONE; Yungtay | — | — |
-| 上南花苑 / Shangnan Huayuan | Shanghai Mitsubishi | Otis | — |
+| 上南花苑 / Shangnan Huayuan | Shanghai Mitsubishi | Otis | 27 years 9 months (original Shanghai Mitsubishi elevators) |
 | 博爱家园 / Bo'ai Jiayuan | Shanghai Mitsubishi | Otis | 25 years 9 months (original Shanghai Mitsubishi elevators, before replacement) |
 | 紫竹华庭 / Zizhu Huating | KONE | Otis | 24 years (original KONE elevators, before replacement) |
 | 恒大星级公寓 / Hengda Xingji Apartments | KONE | Otis (proposed) | — |
