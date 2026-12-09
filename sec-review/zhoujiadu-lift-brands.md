@@ -30,7 +30,7 @@ Yuntai No. 2 Residential Community (云台二小区) differs from the replacemen
 | 云台大厦 / Yuntai Building | Shanghai Mitsubishi | 3 years |
 | 云台二小区（成山路601弄） / Yuntai No. 2 Residential Community (Lane 601, Chengshan Road) | Shanghai Alpha | 8 months |
 | 成山路668弄 / Lane 668, Chengshan Road | Yungtay | 2 years 11 months |
-| 昌里雅苑 / Changli Yayuan | Shanghai Mitsubishi | 1 year 2 months |
+| 昌里雅苑 / Changli Yayuan | Shanghai Mitsubishi | 1 year 2 months (earlier report); replacement in 2025 confirmed by the contributor |
 
 ## Nearby community outside Zhoujiadu
 
@@ -51,6 +51,10 @@ According to feedback from a resident of Jueshi Yuan (爵士苑), the subdistric
 ## Xueye Jiayuan (雪野家园)
 
 According to the contributor, Xueye Jiayuan belongs to Zhoujiadu Subdistrict and its new elevators are **Shanghai Mitsubishi (上海三菱)**. The previous brand, quantity, installation date and whether these were replacement or addition works have not yet been supplied. It is therefore not assigned to the past-five-years replacement/addition comparison above without further information.
+
+## Changli Yayuan (昌里雅苑)
+
+The contributor confirms that Changli Yayuan's **new elevators are Shanghai Mitsubishi (上海三菱)** and were replaced in **2025** (reported as “last year” in the 2026 working conversation). The exact replacement date and previous brand remain to be supplied. The earlier reported service age of 1 year 2 months is retained above as a historical observation, not a continuously updated age.
 
 ## Notes
 
