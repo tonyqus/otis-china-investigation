@@ -5,6 +5,7 @@ This inventory translates the currently compiled table based on field informatio
 | Residential community / address (Chinese and English) | Original or known elevator brand(s) | Replacement / proposed replacement brand | Reported time in service |
 |---|---|---|---|
 | 昌里花园 / Changli Garden | Shanghai Mitsubishi; Hitachi | Otis | 23 years (original Shanghai Mitsubishi and Hitachi elevators, before replacement) |
+| 雪野家园 / Xueye Jiayuan | — | Shanghai Mitsubishi | — |
 | 齐一小区 / Qiyi Residential Community | Mitsubishi | — | — |
 | 齐七小区（昌里东路395弄） / Qiqi Residential Community (Lane 395, Changli East Road) | KONE; Yungtay | — | — |
 | 上南花苑 / Shangnan Huayuan | Shanghai Mitsubishi | Otis | 27 years 9 months (original Shanghai Mitsubishi elevators) |
@@ -46,6 +47,10 @@ Based on the contributor's observations to date, the pattern of coordinated repl
 ## Resident account from Jueshi Yuan (爵士苑)
 
 According to feedback from a resident of Jueshi Yuan (爵士苑), the subdistrict authorities recommended only Otis for the elevator replacement project. The resident stated that the homeowners' committee did not follow that recommendation. The contributor has clarified that no elevator replacement has taken place: the original Shanghai Mitsubishi elevators remain in service, with a reported service age of 19 years 9 months for Building 4. This community therefore is not an example of a completed replacement project selecting Shanghai Mitsubishi instead of Otis. This account is reported by the contributor and has not been independently verified against committee minutes, correspondence, or procurement records. It concerns Jueshi Yuan specifically and does not, by itself, establish a subdistrict-wide requirement to select Otis.
+
+## Xueye Jiayuan (雪野家园)
+
+According to the contributor, Xueye Jiayuan belongs to Zhoujiadu Subdistrict and its new elevators are **Shanghai Mitsubishi (上海三菱)**. The previous brand, quantity, installation date and whether these were replacement or addition works have not yet been supplied. It is therefore not assigned to the past-five-years replacement/addition comparison above without further information.
 
 ## Notes
 
