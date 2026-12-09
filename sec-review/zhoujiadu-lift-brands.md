@@ -54,6 +54,8 @@ According to the contributor, Xueye Jiayuan belongs to Zhoujiadu Subdistrict and
 
 ## Changli Yayuan (昌里雅苑)
 
+According to the contributor, **Changli Yayuan (昌里雅苑) is within Zhoujiadu Subdistrict (周家渡街道)**.
+
 The contributor confirms that Changli Yayuan's **new elevators are Shanghai Mitsubishi (上海三菱)** and were replaced in **2025** (reported as “last year” in the 2026 working conversation). The exact replacement date and previous brand remain to be supplied. The earlier reported service age of 1 year 2 months is retained above as a historical observation, not a continuously updated age.
 
 ## Notes
