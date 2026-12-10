@@ -1,0 +1,25 @@
+# 奥的斯中国区独立调查
+
+> 独立整理奥的斯中国相关的组织架构、公开监管数据、商业贿赂与维保案例、民事诉讼，以及拟供美国证券交易委员会（SEC）查阅的英文案例材料。
+
+阅读案例时，请区分官方认定、当事人或居民陈述与待核线索。监管指标以各专题注明的统计期间、区域和口径为准。
+
+## 调查入口
+
+- [项目 README](https://github.com/tonyqus/otis-china-investigation/blob/main/README.md): 调查背景和专题总目录。
+- [sec-review：拟供SEC查阅的英文案件材料](https://github.com/tonyqus/otis-china-investigation/blob/main/sec-review/README.md): 面向美国证券交易委员会的英文案例材料索引，包含目前掌握的材料和待核事项。
+
+## 公司架构与监管数据
+
+- [Otis 全球领导层与区域运营架构](https://github.com/tonyqus/otis-china-investigation/blob/main/otis-global-leadership.md): 全球领导层与区域运营架构。
+- [奥的斯中国分公司负责人调整](https://github.com/tonyqus/otis-china-investigation/blob/main/china-region-lead-change.md): 中国区相关负责人的公开变动记录。
+- [上海奥的斯与奥的斯机电：官方综合信用评价排名](https://github.com/tonyqus/otis-china-investigation/blob/main/general-credit-ranking.md): 上海监管部门公布的电梯维保单位综合信用评价数据。
+- [上海奥的斯与奥的斯机电：2025—2026年同期一次检验合格率](https://github.com/tonyqus/otis-china-investigation/blob/main/one-time-inspection-qualified-rate.md): 上海奥的斯与奥的斯机电的一次检验合格率对比。
+
+## 调查案例与法律记录
+
+- [Otis 中国历史腐败与商业贿赂案件调查](https://github.com/tonyqus/otis-china-investigation/blob/main/otis-china-corruption-cases.md): 与奥的斯中国有关的历史腐败及商业贿赂案例资料。
+- [奥的斯上海虚假维保及违规维保案例调查](https://github.com/tonyqus/otis-china-investigation/blob/main/otis-shanghai-fake-maintenance.md): 上海地区公开的虚假维保及违规维保案例。
+- [奥的斯上海以外地区虚假维保及违规维保案例调查](https://github.com/tonyqus/otis-china-investigation/blob/main/otis-china-fake-maintenance.md): 上海以外地区公开的虚假维保及违规维保案例。
+- [奥的斯中国相关代理律所与律师公开记录](https://github.com/tonyqus/otis-china-investigation/blob/main/otis-china-law-firms.md): 代理律所和律师的公开记录。
+- [奥的斯中国：维保费用与合同诉讼案例](https://github.com/tonyqus/otis-china-investigation/blob/main/otis-china-maintenance-litigation.md): 维保费用及合同纠纷的民事诉讼案例。
